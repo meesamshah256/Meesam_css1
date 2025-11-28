@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae</title>
+    <style>
+        /* Basic Reset */
+        body, h1, p, span {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f7f9fc;
+            color: #333;
+            padding: 40px 20px;
+        }
+
+        /* Center the content */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Profile Picture */
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #3498db;
+            margin-bottom: 20px;
+        }
+
+        /* Heading */
+        h1 {
+            color: #fff;
+            background-color: #3498db;
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        /* Section Titles */
+        .section-title {
+            font-size: 22px;
+            color: #3498db;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Information Section */
+        .info-section {
+            margin-bottom: 20px;
+        }
+
+        .info-section b {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .info-section span {
+            color: #555;
+        }
+
+        /* Skills & Languages */
+        .skills, .languages {
+            list-style-type: none;
+            padding-left: 0;
+            margin-top: 10px;
+        }
+
+        .skills li, .languages li {
+            font-size: 16px;
+            color: #555;
+            margin: 5px 0;
+        }
+
+        .skills li:before, .languages li:before {
+            content: '✔️';
+            color: #3498db;
+            margin-right: 10px;
+        }
+
+        /* Signature */
+        .signature {
+            font-size: 18px;
+            font-style: italic;
+            text-align: center;
+            margin-top: 40px;
+            color: #555;
+        }
+
+        /* Contact Info and Header Layout */
+        .header-info {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .header-info div {
+            margin-left: 20px;
+        }
+
+        .header-info span {
+            font-size: 16px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- Profile Header Section -->
+        <div class="header-info">
+            <img src="orange.jpg" alt="Profile Picture" class="profile-img">
+            <div>
+                <h1>Syed Meesam Ali Shah</h1>
+                <span>Web Developer & Graphic Designer</span>
+            </div>
+        </div>
+
+        <!-- Personal Information -->
+        <div class="info-section">
+            <h2 class="section-title">Personal Information</h2>
+            <b><span>Name: </span></b> <span>Syed Meesam Ali Shah</span><br>
+            <b><span>Date of Birth: </span></b> <span>29-08-2008</span><br>
+            <b><span>Nationality: </span></b> <span>Pakistani</span><br>
+            <b><span>Address in Pakistan: </span></b> <span>Hyderabad Sindh</span><br>
+            <b><span>Mobile: </span></b> <span>+923191573151</span><br>
+            <b><span>Email: </span></b> <span>meesamshah276@gmail.com</span><br>
+        </div>
+
+        <!-- Education -->
+        <div class="info-section">
+            <h2 class="section-title">Education</h2>
+            <b><span>Currently Study In Intermediate: </span></b> <span>Degree College Qasimabad Hyderabad</span><br>
+            <b><span>Matrix (10th class): </span></b> <span>Vip Public High School Hyderabad</span><br>
+        </div>
+
+        <!-- Experience -->
+        <div class="info-section">
+            <h2 class="section-title">Experience</h2>
+            <b><span>Status: </span></b> <span>Fresh Candidate (No Formal Work Experience Yet)</span><br>
+        </div>
+
+        <!-- Skills -->
+        <div class="info-section">
+            <h2 class="section-title">Skills</h2>
+            <ul class="skills">
+                <li>Graphic Design</li>
+                <li>Web Development</li>
+                <li>MS Office</li>
+                <li>English Language</li>
+            </ul>
+        </div>
+
+        <!-- Languages -->
+        <div class="info-section">
+            <h2 class="section-title">Languages</h2>
+            <ul class="languages">
+                <li>English - Good</li>
+                <li>Urdu - Very Good</li>
+                <li>Sindhi - Very Good</li>
+            </ul>
+        </div>
+
+        <!-- Signature -->
+        <div class="signature">
+            <h2>Signature</h2>
+            <span>Syed Meesam Ali Shah</span>
+        </div>
+    </div>
+
+</body>
+
+</html>
